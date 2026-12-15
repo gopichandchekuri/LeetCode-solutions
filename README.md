@@ -42,6 +42,7 @@ This repository showcases my approach to solving algorithmic and data structure 
 | [0239-sliding-window-maximum](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0704-binary-search](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0704-binary-search/) | Easy |
+| [0875-koko-eating-bananas](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0875-koko-eating-bananas/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -122,6 +123,7 @@ This repository showcases my approach to solving algorithmic and data structure 
 | [0074-search-a-2d-matrix](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0704-binary-search](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0704-binary-search/) | Easy |
+| [0875-koko-eating-bananas](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0875-koko-eating-bananas/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
