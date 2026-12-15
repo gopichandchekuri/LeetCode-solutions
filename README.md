@@ -58,6 +58,7 @@ This repository showcases my approach to solving algorithmic and data structure 
 | [0347-top-k-frequent-elements](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0567-permutation-in-string](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0567-permutation-in-string/) | Medium |
+| [0981-time-based-key-value-store](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0981-time-based-key-value-store/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -75,6 +76,7 @@ This repository showcases my approach to solving algorithmic and data structure 
 | [0242-valid-anagram](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0567-permutation-in-string](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0567-permutation-in-string/) | Medium |
+| [0981-time-based-key-value-store](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0981-time-based-key-value-store/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -128,6 +130,7 @@ This repository showcases my approach to solving algorithmic and data structure 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0704-binary-search](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0704-binary-search/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0875-koko-eating-bananas/) | Medium |
+| [0981-time-based-key-value-store](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0981-time-based-key-value-store/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -164,4 +167,8 @@ This repository showcases my approach to solving algorithmic and data structure 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0239-sliding-window-maximum](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0239-sliding-window-maximum/) | Hard |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0981-time-based-key-value-store](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0981-time-based-key-value-store/) | Medium |
 <!---LeetCode Topics End-->
