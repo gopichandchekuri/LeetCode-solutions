@@ -28,6 +28,7 @@ This repository showcases my approach to solving algorithmic and data structure 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0001-two-sum/) | Easy |
+| [0004-median-of-two-sorted-arrays](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0011-container-with-most-water](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0015-3sum/) | Medium |
 | [0033-search-in-rotated-sorted-array](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
@@ -81,6 +82,7 @@ This repository showcases my approach to solving algorithmic and data structure 
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -124,6 +126,7 @@ This repository showcases my approach to solving algorithmic and data structure 
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0033-search-in-rotated-sorted-array](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
