@@ -123,6 +123,7 @@ This repository showcases my approach to solving algorithmic and data structure 
 | [0042-trapping-rain-water](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0125-valid-palindrome](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0125-valid-palindrome/) | Easy |
 | [0141-linked-list-cycle](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0141-linked-list-cycle/) | Easy |
+| [0143-reorder-list](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0143-reorder-list/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0567-permutation-in-string](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0567-permutation-in-string/) | Medium |
 ## Binary Search
@@ -145,6 +146,7 @@ This repository showcases my approach to solving algorithmic and data structure 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0042-trapping-rain-water/) | Hard |
+| [0143-reorder-list](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0143-reorder-list/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -181,11 +183,13 @@ This repository showcases my approach to solving algorithmic and data structure 
 | ------- | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0141-linked-list-cycle](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0141-linked-list-cycle/) | Easy |
+| [0143-reorder-list](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0143-reorder-list/) | Medium |
 | [0206-reverse-linked-list](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0206-reverse-linked-list/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0021-merge-two-sorted-lists/) | Easy |
+| [0143-reorder-list](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0143-reorder-list/) | Medium |
 | [0206-reverse-linked-list](https://github.com/gopichandchekuri/LeetCode-solutions/tree/main/0206-reverse-linked-list/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
